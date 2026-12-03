@@ -6,3 +6,8 @@ target/
 mm_common/src/test/
 mvc_framework/src/test/
 
+# 大文件仅保留本地，不纳入版本控制
+/.Doc/第4天.zip
+/.Doc/第2天.zip
+/.Doc/第1天.zip
+/.Doc/第5天_最终.zip
